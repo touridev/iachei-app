@@ -1,5 +1,5 @@
 
-![Logo of the project](https://github.com/Lucasdfg07/iachei_app/blob/master/app/assets/images/iachei.png)
+![Logo of the project](https://github.com/touridev/iachei-app/blob/master/app/assets/images/iachei.png)
 
 
 ## Iachei APP
@@ -59,95 +59,95 @@ Here are the technologies used in this project.
 
 ### First sketch
 
-![CD Sketch](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/iacheiAPPV1.vpd.png)
+![CD Sketch](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/iacheiAPPV1.vpd.png)
 
 ### Second try
 
-![CD V1](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/iacheiAPPV2.vpd.png)
+![CD V1](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/iacheiAPPV2.vpd.png)
 
 ### Getting better...
 
-![CD V2](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/iacheiAPPV3.vpd.png)
+![CD V2](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/iacheiAPPV3.vpd.png)
 
 
 ## How to use
 
 ### The app's initial page have google and facebook auth to Login or register. You can choose which way is better for you :p
 
-![Initial image](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/initial_page.png)
+![Initial image](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/initial_page.png)
 
-![Login image](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/login_page.png)
+![Login image](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/login_page.png)
 
-![Register image](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/register_page.png)
+![Register image](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/register_page.png)
 
 ### Yayyy, we're logged. For now you have to choose if it's a watcher client or a shopkeeper.
 
-![Choose type image](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/choose_type.png)
+![Choose type image](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/choose_type.png)
 
 ### Now, tell the city that you live.
 
-![Cities image](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/choose_city.png)
+![Cities image](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/choose_city.png)
 
 ### We're on the way!!! That's the initial page of the app.
 
 #### If it has establishments registered:
 
-![Establishments image](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/establishments2.png)
+![Establishments image](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/establishments2.png)
 
-![Establishments image](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/establishments3.png)
+![Establishments image](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/establishments3.png)
 
 #### But if it's not:
 
-![Establishments image](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/establishments.png)
+![Establishments image](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/establishments.png)
 
 ### If you're a shopkeeper, you have some additional options on menu.
 
-![Shopkeeper initial page](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/shopkeeper_initial_page.png)
+![Shopkeeper initial page](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/shopkeeper_initial_page.png)
 
 ### We can register a new establishment.
 
-![New Establishment](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/new_establishment.png)
+![New Establishment](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/new_establishment.png)
 
-![New Establishment](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/new_establishment2.png)
+![New Establishment](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/new_establishment2.png)
 
 ### Let's see my establishment's tab.
 
-![My Establishment](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/my_establishments.png)
+![My Establishment](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/my_establishments.png)
 
 ### Hmmm, so we can edit or delete the establishment if it's mine...
 
-![Show Establishment](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/show_establishment.png)
+![Show Establishment](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/show_establishment.png)
 
-![Show Establishment](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/show_establishment_2.png)
+![Show Establishment](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/show_establishment_2.png)
 
-![Show Establishment](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/show_establishment3.png)
+![Show Establishment](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/show_establishment3.png)
 
-![Show Establishment](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/show_establishment4.png)
+![Show Establishment](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/show_establishment4.png)
 
-![Show Establishment](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/show_establishment5.png)
+![Show Establishment](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/show_establishment5.png)
 
-![Show Establishment](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/show_establishment6.png)
+![Show Establishment](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/show_establishment6.png)
 
 ### We can also edit or register some new address to the establishment. It's easier for franchises at the same city or not.
 
 ### If you have the Admin Permission:
 
-![Admin Initial](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/admin_initial_page.png)
+![Admin Initial](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/admin_initial_page.png)
 
 ### You can register or edit somo City:
 
-![Admin Cities](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/about_city.png)
+![Admin Cities](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/about_city.png)
 
 
 ### And register or Edit some category
 
-![Admin Categories](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/admin_categories.png)
+![Admin Categories](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/admin_categories.png)
 
 
-![Admin Category](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/admin_category.png)
+![Admin Category](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/admin_category.png)
 
 
-![Admin Category](https://github.com/Lucasdfg07/iachei_app/blob/master/public/iachei_photos/admin_category2.png)
+![Admin Category](https://github.com/touridev/iachei-app/blob/master/public/iachei_photos/admin_category2.png)
 
 
 ## Features
@@ -173,9 +173,9 @@ Here are the technologies used in this project.
 
 
 ## Links
-  - Repository: https://github.com/Lucasdfg07/iachei_app
+  - Repository: https://github.com/touridev/iachei-app
     - In case of sensitive bugs like security vulnerabilities, please contact
-      Lucassiqueiraferandes07@gmail.com directly instead of using issue tracker. We value your effort
+      ftorjob@gmail.com directly instead of using issue tracker. We value your effort
       to improve the security and privacy of this project!
 
   ## Versioning
@@ -183,9 +183,5 @@ Here are the technologies used in this project.
   1.0.0.0
 
 
-  ## Authors
-
-  * **Lucas Siqueira Fernandes** 
-
-  Please follow github and join us!
+  Please follow github and join me!
   Thanks to visiting me and good coding!
